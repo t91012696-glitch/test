@@ -1,0 +1,6 @@
+# Example file
+
+This file demonstrates a simple change on the example-feature branch.
+
+- Purpose: show how to open a pull request from a feature branch to main.
+- File: examples/example.txt
